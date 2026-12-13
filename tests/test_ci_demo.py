@@ -11,4 +11,4 @@ def test_calculate_average_single_number():
 
 
 def test_calculate_average_failure():
-    assert calculate_average([10, 20]) == 100
+    assert calculate_average([10, 20]) == 15
